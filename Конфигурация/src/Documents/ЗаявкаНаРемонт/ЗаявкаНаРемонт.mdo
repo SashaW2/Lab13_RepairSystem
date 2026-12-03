@@ -7,13 +7,13 @@
     <listType typeId="b9ffcb28-937f-4a49-80fc-a910a219ef7d" valueTypeId="38543d72-9aa2-456c-9b8e-4f43c878230e"/>
     <managerType typeId="dacb1456-8b83-4949-85bf-cfc3424fbd40" valueTypeId="94978690-b143-48ac-8475-848e967f48db"/>
   </producedTypes>
-  <name>Заявканаремонт</name>
+  <name>ЗаявкаНаРемонт</name>
   <synonym>
     <key>ru</key>
-    <value>Заявканаремонт</value>
+    <value>Заявка на ремонт</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <inputByString>Document.Заявканаремонт.StandardAttribute.Number</inputByString>
+  <inputByString>Document.ЗаявкаНаРемонт.StandardAttribute.Number</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>

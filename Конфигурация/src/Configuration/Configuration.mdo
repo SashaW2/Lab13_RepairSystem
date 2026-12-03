@@ -41,6 +41,6 @@
   <catalogs>Catalog.Видынеисправностей</catalogs>
   <catalogs>Catalog.Оборудование</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
-  <documents>Document.Заявканаремонт</documents>
+  <documents>Document.ЗаявкаНаРемонт</documents>
   <reports>Report.ЗаявкиПоНеисправностям</reports>
 </mdclass:Configuration>
