@@ -7,14 +7,14 @@
     <listType typeId="07ccf893-8787-4851-96a7-b05aae20978f" valueTypeId="4133357f-c6a6-46e1-9899-18de075b53a7"/>
     <managerType typeId="a2cc20be-b00c-4962-892f-c4f09bd26e04" valueTypeId="e909257e-12f1-41da-824d-241550a5166a"/>
   </producedTypes>
-  <name>Справочник</name>
+  <name>Видынеисправностей</name>
   <synonym>
     <key>ru</key>
     <value>Виды неисправностей</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
-  <inputByString>Catalog.Справочник.StandardAttribute.Code</inputByString>
-  <inputByString>Catalog.Справочник.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Видынеисправностей.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Видынеисправностей.StandardAttribute.Description</inputByString>
   <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>

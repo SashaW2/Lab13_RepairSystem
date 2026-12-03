@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7d17153e-2ed9-48ac-91d9-e8748bf493bd">
+  <producedTypes>
+    <objectType typeId="365d8de3-0b86-413a-8ccc-8b683d968b35" valueTypeId="8228eb1f-17f1-4d9b-a56c-0bcbb4bd9bee"/>
+    <refType typeId="b71314b9-13d9-44c7-a2e1-e427f9964546" valueTypeId="f4e5da4d-d43d-49b2-89e0-511d23ab640c"/>
+    <selectionType typeId="a202e232-36e6-4b45-a499-7feeb59ac856" valueTypeId="c0695dc0-d12d-43c4-8253-ac7899331021"/>
+    <listType typeId="b9ffcb28-937f-4a49-80fc-a910a219ef7d" valueTypeId="38543d72-9aa2-456c-9b8e-4f43c878230e"/>
+    <managerType typeId="dacb1456-8b83-4949-85bf-cfc3424fbd40" valueTypeId="94978690-b143-48ac-8475-848e967f48db"/>
+  </producedTypes>
+  <name>Заявканаремонт</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявканаремонт</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.Заявканаремонт.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="3e724768-b9e5-4571-94ba-dd7e7750ea1d">
+    <name>Оборудование</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оборудование</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Оборудование</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c2f4aea7-2141-43fc-ab3e-a98c235e3877">
+    <name>Видынеисправностей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Видынеисправностей</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Видынеисправностей</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1ba3d0ef-2b9b-4dc7-bb8f-d8cba7e86306">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Document>
