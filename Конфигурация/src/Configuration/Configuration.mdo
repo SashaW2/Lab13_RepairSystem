@@ -42,4 +42,5 @@
   <catalogs>Catalog.Оборудование</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
   <documents>Document.Заявканаремонт</documents>
+  <reports>Report.ЗаявкиПоНеисправностям</reports>
 </mdclass:Configuration>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="23764a4d-8021-4e48-9b3e-83741b197d38">
+  <producedTypes>
+    <objectType typeId="26f071b7-9f95-42b9-a74a-5d3d5e5559ef" valueTypeId="7939d82d-e3e0-4d11-97c9-fdd96cd63042"/>
+    <managerType typeId="5abc4b0a-18f6-4f91-af77-8805abcc4488" valueTypeId="06355ec3-a290-435c-bf67-616c9f1f9009"/>
+  </producedTypes>
+  <name>ЗаявкиПоНеисправностям</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявки по неисправностям</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ЗаявкиПоНеисправностям.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="1867ed60-1eb4-4e20-bd5e-f3a6164ff31a">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

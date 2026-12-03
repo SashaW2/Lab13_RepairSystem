@@ -41,10 +41,10 @@
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="c2f4aea7-2141-43fc-ab3e-a98c235e3877">
-    <name>Видынеисправностей</name>
+    <name>ВидНеисправности</name>
     <synonym>
       <key>ru</key>
-      <value>Видынеисправностей</value>
+      <value>Вид неисправности</value>
     </synonym>
     <type>
       <types>CatalogRef.Видынеисправностей</types>
