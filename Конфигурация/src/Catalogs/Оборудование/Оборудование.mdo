@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d958c83c-543d-4fab-816a-21a32b4980eb">
+  <producedTypes>
+    <objectType typeId="99293b19-e542-442f-a4f1-f1324bc84d87" valueTypeId="41a38111-1d9f-4210-9328-1ac5f15382c1"/>
+    <refType typeId="9d5b9599-d0e1-450a-856d-5e9516d51a60" valueTypeId="a11771e9-899f-4513-bb96-671a9e1da872"/>
+    <selectionType typeId="8f69c8c9-59ea-4c5f-bcac-53fffdfd5550" valueTypeId="e842934b-8bf9-431a-9a7d-fba9e5c05b73"/>
+    <listType typeId="fa27c9fd-c7dc-423e-9372-5e9a5bdb0a58" valueTypeId="79ff27e9-7b8b-426b-9c36-04b49a16476f"/>
+    <managerType typeId="ae544eab-32ef-4579-acb0-eb5887a60fba" valueTypeId="0794ff60-80cb-491f-81b0-098588ea3669"/>
+  </producedTypes>
+  <name>Оборудование</name>
+  <synonym>
+    <key>ru</key>
+    <value>Оборудование</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Оборудование.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Оборудование.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="78fb8112-d7b2-4f62-aba9-18f41053be89">
+    <name>ИнвентарныйНомер</name>
+    <synonym>
+      <key>ru</key>
+      <value>Инвентарный номер</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
