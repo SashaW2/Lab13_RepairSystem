@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e7942702-d59c-40de-931d-b94bb967c9ec">
+  <producedTypes>
+    <objectType typeId="aedef557-426e-4087-9ca2-ec6c5dbd4608" valueTypeId="7ad13cc3-5ca0-4667-9f3a-c6d10bc03501"/>
+    <refType typeId="09a9c9ee-e2b2-4479-8142-b229c64177fd" valueTypeId="869e2f64-1098-460e-8f12-68bdad789e19"/>
+    <selectionType typeId="7497e846-786f-47f5-b0e0-95a8f4914528" valueTypeId="96dcf874-8aa8-4866-9bb8-5c43f952bcb6"/>
+    <listType typeId="2cc09c9e-ebf7-4910-9e4b-47333266dad1" valueTypeId="a2b2970e-2320-4096-b18f-9a5089f00312"/>
+    <managerType typeId="3bb85869-b646-43b1-b32a-ea0945ff0f42" valueTypeId="41ddd236-2ce6-4498-885c-be2379d8da11"/>
+  </producedTypes>
+  <name>ВидыНеисправностей</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды неисправностей</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ВидыНеисправностей.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ВидыНеисправностей.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
