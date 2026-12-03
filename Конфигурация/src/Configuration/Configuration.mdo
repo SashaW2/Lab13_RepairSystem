@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="61e82f33-f7e7-4637-afcd-431257b70d97">
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="58248505-af51-46c3-b467-015279c739e4">
   <name>Конфигурация</name>
   <synonym>
     <key>ru</key>
     <value>Конфигурация</value>
   </synonym>
-  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="673e0c6f-ca07-4456-843e-ff5fe268aa9f"/>
-  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="9bc49182-4930-4756-b185-51dc331d09be"/>
-  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="43e54079-773d-4b5f-a7bb-7c3eb0330b9c"/>
-  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="228e5c74-9cef-43ec-a181-ee0997d96253"/>
-  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="e95ffd0c-33ed-40ee-b3d5-7c261d7e4208"/>
-  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="72e790db-729e-4199-8a24-8a648016d3e6"/>
-  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="a5b11c3b-431f-4c59-ac96-07988ce49a46"/>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="8d0170cd-6618-45fb-9948-0a0f8f67b845"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="db5935f8-c49d-4af1-a36f-33ccd83f2fa7"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="4c6153f7-3a95-400b-bfb6-9fe5afbe85ed"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="1347d8d2-91cd-4319-91d9-9c26cb394c8b"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="36f8f65a-046a-4b63-8914-f0c792a75142"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="acdf5056-99c2-45b1-a1bb-00d04690226d"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="a7d16ed0-6595-41ca-ba17-dfd0445fd556"/>
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
@@ -30,7 +30,7 @@
   <modalityUseMode>DontUse</modalityUseMode>
   <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
   <compatibilityMode>8.5.1</compatibilityMode>
-  <languages uuid="ce3049aa-f369-4331-bb8b-905285700b16">
+  <languages uuid="66f19879-9a7a-4217-9a57-aea23de3a495">
     <name>Русский</name>
     <synonym>
       <key>ru</key>
@@ -38,4 +38,7 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <catalogs>Catalog.Оборудование</catalogs>
+  <catalogs>Catalog.Сотрудники</catalogs>
+  <catalogs>Catalog.Справочник</catalogs>
 </mdclass:Configuration>
